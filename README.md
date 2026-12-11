@@ -44,3 +44,5 @@ Araç: Claude
 | Fikir ve planlama | Proje fikirleri, ekranlar ve veri modeli |
 | Geliştirme | React bileşenleri, hesaplamalar, CSS |
 | Hata Ayıklama | Bazı hata mesajlarından karşılık alındı |
+
+🔗 Canlı site: https://zamanyolcusu.netlify.app
