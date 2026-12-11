@@ -39,3 +39,4 @@ Araç: Claude
 |---|---|
 | Fikir ve planlama | Proje fikirleri, ekranlar ve veri modeli |
 | Geliştirme | React bileşenleri, hesaplamalar, CSS |
+| Hata Ayıklama |
