@@ -39,5 +39,3 @@ Araç: Claude
 |---|---|
 | Fikir ve planlama | Proje fikirleri, ekranlar ve veri modeli |
 | Geliştirme | React bileşenleri, hesaplamalar, CSS |
-| Test | Tarayıcı testi |
-| Dokümantasyon | README taslağı |
